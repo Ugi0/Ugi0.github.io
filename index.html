@@ -1,121 +1,267 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>Ugi's page</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Ugi - software developer and cybersecurity master's student. Projects in web, backend and Android development.">
+        <title>Ugi | Software Developer</title>
         <link rel="stylesheet" href="styles/style.css">
     </head>
     <body>
-        <div class="Title">
-            <a href="#AboutMe"> <h2>01. About me</h2> </a>
-            <a href=#projects> <h2>02. Projects</h2> </a>
-            <a href=#work> <h2>03. Work</h2> </a>
-            <a href=#contact> <h2>04. Contact</h2> </a>
-        </div>
-        <section id="AboutMe">
-            <div class="ProjectTitle">
-                <h1>
-                    01. About me
-                </h1>
-                <div class="Line"></div>
-            </div>
-            <p>
-                I am a finnish guy who likes to spend his time coding and doing other kinds of fun stuff.
-            </p>
-            <p>
-                Currently I am studying at Turku University as a second year student in ICT.
-            </p>
-        </section>
-        <section id="projects">
-            <div class="ProjectTitle">
-                <h1>
-                    02. Projects that I've done
-                </h1>
-                <div class="Line"></div>
-            </div>
-            <div class="project">
-                <img src="images/MusicApp.gif">
-                <div class="projectDiv">
-                    <h2>Music App</h2>
-                    <div class="projectBox">
-                        <p>A personal project to learn android development and also make a useful app that I can use.</p>
-                        <p>The app can read and play back locally downloaded songs.</p>
-                        <p>This project is coded using java and uses xml for layouts.</p>
-                    </div>
-                    <div class="UsedTechnologies">
-                        <p>Android</p>
-                        <p>Java</p>
-                        <p>XML</p>
-                    </div>
-                    <div class="projectLinks">
-                        <a href="https://github.com/Ugi0/Music-app"><img src="icons/github.svg"></a>
-                    </div>
+        <header class="Nav">
+            <a class="Brand" href="#top">Ugi</a>
+            <nav>
+                <a href="#about"><span>01.</span> About</a>
+                <a href="#work"><span>02.</span> Work</a>
+                <a href="#projects"><span>03.</span> Projects</a>
+                <a href="#contact"><span>04.</span> Contact</a>
+                <a class="IconLink" href="https://github.com/Ugi0" aria-label="GitHub profile"><img src="icons/github.svg" alt=""></a>
+            </nav>
+        </header>
+
+        <main id="top">
+            <section class="Hero">
+                <p class="HeroIntro">Hi, my name is</p>
+                <h1>Ugi.</h1>
+                <p class="HeroTagline">Software developer and cybersecurity master's student.</p>
+                <p class="HeroText">I build web applications, backends and the tools around them, from Discord bots to a self-hosted mail server.</p>
+                <div class="HeroActions">
+                    <a class="Button" href="#projects">View my projects</a>
+                    <a class="Button ButtonGhost" href="https://github.com/Ugi0">GitHub</a>
                 </div>
-            </div>
-            <div class="project">
-                <div class="projectDiv" style="text-align: start;">
-                    <h2>Bungie API Bot</h2>
-                    <div class="projectBox">
-                        <p>A collaborated project for a discord bot that fetches data from the Bungie API about statistics in-game.</p>
-                        <p>This data is processed and users are given roles or perks on a discord server through discord API.</p>
-                        <p>This project is coded using typescript but includes a front-end which is written in HTML and CSS.</p>
-                    </div>
-                    <div class="UsedTechnologies">
-                        <p>Typescript</p>
-                        <p>Node</p>
-                        <p>Databases</p>
-                        <p>API</p>
-                        <p>HTML and CSS</p>
-                    </div>
-                    <div class="projectLinks">
-                        <a><img src="icons/github.svg"></a>
-                    </div>
+            </section>
+
+            <section id="about">
+                <div class="SectionTitle">
+                    <h2><span>01.</span> About me</h2>
+                    <div class="Line"></div>
                 </div>
-                <img src="images/Bungie.jpg">
-            </div>
-            <div class="project">
-                <img src="images/AdventOfCode.jpg">
-                <div class="projectDiv">
-                    <h2>Advent of Code 2022</h2>
-                    <div class="projectBox">
-                        <p>Advent of Code is an Advent calendar of small programming puzzles for a variety of skill sets and skill levels.</p>
-                        <p>The year 2022 is the only one I seriously tried to complete and managed to do so.</p>
-                        <p>All of the solutions are done in python.</p>
-                    </div>
-                    <div class="UsedTechnologies">
-                        <p>Python</p>
-                        <p>Puzzles</p>
-                    </div>
-                    <div class="projectLinks">
-                        <a href="https://github.com/Ugi0/2022AOC"><img src="icons/github.svg"></a>
-                    </div>
+                <div class="Prose">
+                    <p>I am a Finnish developer who likes to spend my time coding and creating things that are actually useful to people.</p>
+                    <p>I have been programming since I was 12 years old and have been doing it professionally for a few years now. I have experience in web development, backend development and Android development.</p>
+                    <p>Currently I am doing my master's degree in cybersecurity at the University of Turku.</p>
                 </div>
-            </div>
-        </section>
-        <section id="work">
-            <div class="ProjectTitle">
-                <h1>
-                    03. Work
-                </h1>
-                <div class="Line"></div>
-            </div>
-            <p>
-                So far I have not gotten any real work experience. I am always looking for places to improve and learn more.
-            </p>
-        </section>
-        <section id="contact">
-            <div class="ProjectTitle">
-                <h1>
-                    04. Contact
-                </h1>
-                <div class="Line"></div>
-            </div>
-            <p>
-                I can be contacted using almost any media but easiest is to send me an email at <u>javest@utu.fi</u>
-            </p>
-        </section>
-        <div class="Sidebar">
-            <a href="https://discordapp.com/users/190157848246878208"><img src="icons/discord.svg"></a>
-            <a href="https://github.com/Ugi0"><img src="icons/github.svg"></a>
-        </div>
+            </section>
+
+            <section id="work">
+                <div class="SectionTitle">
+                    <h2><span>02.</span> Work</h2>
+                    <div class="Line"></div>
+                </div>
+                <article class="Job">
+                    <div class="JobHeader">
+                        <h3>Software Developer <span class="Accent">@ Turku Research Institute for Learning Analytics</span></h3>
+                        <p class="JobMeta">University of Turku &middot; about 2.5 years</p>
+                    </div>
+                    <p>For the past two and a half years I have been working on ViLLE, a digital learning platform developed at the Turku Research Institute for Learning Analytics (TRILA) at the University of Turku. Teachers and students in Finnish schools use ViLLE for exercises, automatic assessment and following learning progress.</p>
+                    <p>ViLLE is built in Java with the Vaadin framework, so the user interface is written in Java on the server side. My work is developing new features and maintaining the platform, from the UI to the services behind it.</p>
+                    <ul class="Tags">
+                        <li>Java</li>
+                        <li>Vaadin</li>
+                        <li>Web development</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section id="projects">
+                <div class="SectionTitle">
+                    <h2><span>03.</span> Projects</h2>
+                    <div class="Line"></div>
+                </div>
+
+                <article class="Featured">
+                    <div class="FeaturedMedia">
+                        <img src="images/MusicApp.gif" alt="Music App playing a song on an Android phone" loading="lazy">
+                    </div>
+                    <div class="FeaturedBody">
+                        <p class="Overline">Featured project</p>
+                        <h3>Music App</h3>
+                        <div class="FeaturedText">
+                            <p>A personal project to learn Android development and make an app that I actually use.</p>
+                            <p>The app reads and plays back locally downloaded songs, and can download new songs through its own server, the Music Downloader.</p>
+                            <p>It is written in Java and uses XML for its layouts. To get new songs, the app logs in to the server with a JWT token, starts a download job through its REST API, follows the job's status and saves the finished audio file to the phone.</p>
+                        </div>
+                        <ul class="Tags">
+                            <li>Android</li>
+                            <li>Java</li>
+                            <li>XML</li>
+                            <li>REST API</li>
+                            <li>JWT</li>
+                        </ul>
+                        <div class="Links">
+                            <a href="https://github.com/Ugi0/Music-app" aria-label="Music App source code on GitHub"><img src="icons/github.svg" alt=""></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="Featured">
+                    <div class="FeaturedMedia">
+                        <img src="images/Bungie.jpg" alt="Destiny 2 artwork" loading="lazy">
+                    </div>
+                    <div class="FeaturedBody">
+                        <p class="Overline">Featured project</p>
+                        <h3>Argos Bot</h3>
+                        <div class="FeaturedText">
+                            <p>A Discord bot and web panel for the Venerity Destiny 2 clan, made together with a friend. It started as a replacement for a popular bot that kept going down, and has been running since 2022.</p>
+                            <p>Members link their Bungie account to Discord. Argos then uses the Bungie API to track their raid and dungeon completions, and gives them server roles and Discord Linked Roles that show those achievements on their profiles.</p>
+                            <p>It also runs LFG posts with queues and timezones, posts a weekly X&ucirc;r vendor embed automatically, and has stats, leaderboard and clan request commands. On the web panel, members can see their stats and a 3D render of their character.</p>
+                        </div>
+                        <ul class="Tags">
+                            <li>TypeScript</li>
+                            <li>discord.js</li>
+                            <li>Bungie API</li>
+                            <li>Express</li>
+                            <li>SQL</li>
+                            <li>Three.js</li>
+                        </ul>
+                        <div class="Links">
+                            <a href="https://github.com/TenDRILLL/Argos" aria-label="Argos source code on GitHub"><img src="icons/github.svg" alt=""></a>
+                            <a href="https://panel.venerity.xyz/" aria-label="Argos web panel"><img src="icons/link.svg" alt=""></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="Featured">
+                    <div class="FeaturedMedia">
+                        <img src="images/AdventOfCode.jpg" alt="Advent of Code" loading="lazy">
+                    </div>
+                    <div class="FeaturedBody">
+                        <p class="Overline">Featured project</p>
+                        <h3>Advent of Code</h3>
+                        <div class="FeaturedText">
+                            <p>Advent of Code is an Advent calendar of small programming puzzles for a variety of skill sets and skill levels.</p>
+                            <p>I have used it as a yearly excuse to practise a language: 2022 was solved in Python, 2023 in C++ and 2025 in Java.</p>
+                            <p>All of my solutions are collected into a single repository.</p>
+                        </div>
+                        <ul class="Tags">
+                            <li>Python</li>
+                            <li>C++</li>
+                            <li>Java</li>
+                            <li>Algorithms</li>
+                        </ul>
+                        <div class="Links">
+                            <a href="https://github.com/Ugi0/AOC" aria-label="Advent of Code solutions on GitHub"><img src="icons/github.svg" alt=""></a>
+                        </div>
+                    </div>
+                </article>
+
+                <h3 class="SubTitle">Other noteworthy projects</h3>
+                <div class="CardGrid">
+                    <article class="Card">
+                        <div class="CardTop">
+                            <h4>Mailserver</h4>
+                            <a href="https://github.com/Ugi0/Mailserver" aria-label="Mailserver source code on GitHub"><img src="icons/github.svg" alt=""></a>
+                        </div>
+                        <p>A self-hosted mail server built on docker-mailserver. I wrote the web app around it, where invited users register with a one-time code and manage their mailbox and filtering rules.</p>
+                        <p>It also sends email for my other applications, with DKIM, SPF and DMARC set up so the mail doesn't end up in spam.</p>
+                        <ul class="Tags">
+                            <li>React</li>
+                            <li>TypeScript</li>
+                            <li>Express</li>
+                            <li>PostgreSQL</li>
+                            <li>Python / FastAPI</li>
+                            <li>Docker</li>
+                            <li>SMTP</li>
+                        </ul>
+                    </article>
+                    <article class="Card">
+                        <div class="CardTop">
+                            <h4>Tokki Roulette</h4>
+                            <div class="CardLinks">
+                                <a href="https://github.com/Ugi0/TokkiRoulette" aria-label="Tokki Roulette source code on GitHub"><img src="icons/github.svg" alt=""></a>
+                                <a href="https://roulette.tokkicorp.com/" aria-label="Tokki Roulette live site"><img src="icons/link.svg" alt=""></a>
+                            </div>
+                        </div>
+                        <p>A roulette page for a Twitch community, built to replace an old tool that turned into a subscription service.</p>
+                        <p>It listens to Twitch channel prediction events in real time, shows an animated roulette with a Live2D character, and stores every prediction and vote so we can make monthly prediction reports on an analytics page.</p>
+                        <ul class="Tags">
+                            <li>React</li>
+                            <li>TypeScript</li>
+                            <li>PixiJS / Live2D</li>
+                            <li>WebSockets</li>
+                            <li>Twitch EventSub</li>
+                            <li>PostgreSQL</li>
+                            <li>Docker</li>
+                        </ul>
+                    </article>
+                    <article class="Card">
+                        <div class="CardTop">
+                            <h4>Confessions</h4>
+                            <a href="https://github.com/Ugi0/RotxxyConfessions" aria-label="Confessions source code on GitHub"><img src="icons/github.svg" alt=""></a>
+                        </div>
+                        <p>An anonymous confession website made for a Twitch streamer's community.</p>
+                        <p>Viewers submit confessions by category, moderators log in with their Twitch account to review and approve them, and the streamer gets their own view for reading the approved confessions on stream.</p>
+                        <ul class="Tags">
+                            <li>React</li>
+                            <li>TypeScript</li>
+                            <li>Express</li>
+                            <li>Twitch OAuth</li>
+                            <li>PostgreSQL</li>
+                            <li>Docker</li>
+                        </ul>
+                    </article>
+                    <article class="Card">
+                        <div class="CardTop">
+                            <h4>TokkiBot</h4>
+                            <a href="https://github.com/Ugi0/TokkiBot" aria-label="TokkiBot source code on GitHub"><img src="icons/github.svg" alt=""></a>
+                        </div>
+                        <p>A Discord bot for the TokkiCorp Discord server.</p>
+                        <p>It provides slash commands that serve images from its own database, with buttons that let users report bad content, and scheduled jobs. New versions are deployed to the server automatically with Ansible.</p>
+                        <ul class="Tags">
+                            <li>TypeScript</li>
+                            <li>discord.js</li>
+                            <li>SQLite</li>
+                            <li>Node</li>
+                            <li>Ansible</li>
+                        </ul>
+                    </article>
+                    <article class="Card">
+                        <div class="CardTop">
+                            <h4>Music Downloader</h4>
+                            <a href="https://github.com/Ugi0/MusicDownloader" aria-label="Music Downloader source code on GitHub"><img src="icons/github.svg" alt=""></a>
+                        </div>
+                        <p>The server for my Music App, which lets me download songs straight from the app.</p>
+                        <p>Users register and log in with JWT authentication, downloads run as background jobs in a Celery task queue using yt-dlp, and the audio files are processed and tagged before being sent to the phone.</p>
+                        <ul class="Tags">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>Celery</li>
+                            <li>Redis</li>
+                            <li>PostgreSQL</li>
+                            <li>Docker</li>
+                        </ul>
+                    </article>
+                    <article class="Card">
+                        <div class="CardTop">
+                            <h4>BGP Protocol Simulator</h4>
+                            <a href="https://github.com/Ugi0/BGP-Protocol" aria-label="BGP Protocol Simulator source code on GitHub"><img src="icons/github.svg" alt=""></a>
+                        </div>
+                        <p>A course project for Protocol Processing and Security at the University of Turku that shows how the BGP routing protocol works.</p>
+                        <p>It simulates up to ten routers on a topology you configure. The routers exchange real BGP-style messages to build their routing tables, and from the command line you can crash routers, shut them down gracefully, send packets and visualise the network.</p>
+                        <ul class="Tags">
+                            <li>Java</li>
+                            <li>Networking</li>
+                            <li>Sockets</li>
+                            <li>Multithreading</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact">
+                <div class="SectionTitle">
+                    <h2><span>04.</span> Contact</h2>
+                    <div class="Line"></div>
+                </div>
+                <div class="Contact">
+                    <p>I am always happy to talk about new opportunities, projects or anything code related. The easiest way to reach me is by email.</p>
+                    <a class="Button" href="mailto:ugi@iki.fi">Say hello</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="Footer">
+            <a href="https://github.com/Ugi0">Designed and built by Ugi</a>
+        </footer>
     </body>
 </html>
